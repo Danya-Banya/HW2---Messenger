@@ -1,0 +1,86 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+body {
+  background-color: #222;
+  padding: 10px;
+}
+header {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 10px 10px;
+  display: flex;
+  justify-items: start;
+  gap: 20px;
+  align-items: center;
+}
+.avatar {
+  margin: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  background-color: #fff;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #2c6bff;
+}
+main {
+  background-color: #fff;
+  border-radius: 20px;
+  margin: 0;
+  margin-top: 10px;
+  height: 380px;
+  padding: 10px;
+  justify-items: start;
+  overflow-y: scroll;
+}
+footer {
+  margin-top: 10px;
+  gap: 5px;
+}
+.messagePlace {
+  display: flex;
+  gap: 5px;
+}
+.message-input {
+  background-color: #fff;
+  border: 2px #000 solid;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+}
+.send-button {
+  background-color: black;
+  color: #fff;
+  padding: 10px;
+  width: 150px;
+  border-radius: 10px;
+  border: 2px #fff solid;
+}
+.message {
+  background-color: #000;
+  padding: 5px 5px 5px 5px;
+  color: #fff;
+  border-radius: 2px 10px 10px 10px;
+  min-width: 500px;
+  max-width: 80%;
+  margin-top: 10px;
+  display: grid;
+  height: auto;
+}
+.error-toast {
+  color: #ff0000;
+  margin-bottom: 10px;
+}
+.message-text {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.message-time {
+  justify-self: end;
+}

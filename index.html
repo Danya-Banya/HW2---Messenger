@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Messenger</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="chat-header">
+        <div class="avatar">Я</div>
+        <div class="user-info"><h2>Мой контакт</h2></div>
+      </header>
+    </div>
+    <main class="chat-window" id="chat-window"></main>
+    <footer class="chat-input-area">
+      <div class="error-toast" id="error-toast"></div>
+      <div class="messagePlace">
+        <input
+          type="text"
+          id="message-input"
+          placeholder="Введите сообщение..."
+          class="message-input"
+        />
+        <button id="send-button" class="send-button" type="button">
+          Отправить
+        </button>
+      </div>
+    </footer>
+    <script src="./main.js"></script>
+  </body>
+</html>
